@@ -1,0 +1,24 @@
+# Generated apps, packages, and test fixtures
+/build/
+/dist/
+*.app/
+*.dSYM/
+
+# macOS, Xcode, and Python local state
+.DS_Store
+._*
+DerivedData/
+xcuserdata/
+*.xcuserstate
+__pycache__/
+*.pyc
+
+# Local configuration and signing material
+.env
+.env.*
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
